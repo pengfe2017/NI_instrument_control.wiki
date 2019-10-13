@@ -3,3 +3,5 @@ some useful links:
 
 1. https://nimi-python.readthedocs.io/en/master/index.html
 1. [NI modular instrument python API](https://nimi-python.readthedocs.io/en/master/index.html)
+1. [How to program a NI DCPower supply](http://zone.ni.com/reference/en-XX/help/370736R-01/ni_dc_power_supplies_help/software_behavior/)
+1. [PyPi nidigital, but currently there is no document for explanation](https://pypi.org/project/nidigital/)
